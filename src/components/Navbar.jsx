@@ -5,9 +5,9 @@ import { IoMdClose } from "react-icons/io";
 import { IoIosMenu } from "react-icons/io";
 
 const Navbar = () => {
-  const [showMenue, SetShowMenue] = useState(false);
-  const handleTooggleMenue = () => {
-    SetShowMenue(!showMenue);
+  const [showMenu, SetShowMenu] = useState(false);
+  const handleTooggleMenu = () => {
+    SetShowMenu(!showMenu);
   };
   return (
     <header className="text-white bg-black">
@@ -21,14 +21,14 @@ const Navbar = () => {
           <a href="">About</a>
           <Button content={"Get Started"} className={"bg-green-400"} />
         </div>
-        <button onClick={handleTooggleMenue} className="block md:hidden ">
-          {showMenue ? <IoMdClose size={20} /> : <IoIosMenu size={20} />}
+        <button onClick={handleTooggleMenu} className="block md:hidden ">
+          {showMenu ? <IoMdClose size={20} /> : <IoIosMenu size={20} />}
         </button>
       </nav>
 
       <nav
         className={
-          showMenue
+          showMenu
             ? "fixed left-0 top-0 bg-black w-[60%] border-r border-gray-900 h-full ease-in-out duration-500 md:hidden"
             : "fixed left-[-100%] md:hidden"
         }
